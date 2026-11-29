@@ -127,12 +127,6 @@ CTRunArray class >> scanFrom: strm [
 		char == $n ifTrue: [attrList add: (TextEmphasis normal)].
 		char == $- ifTrue: [attrList add: (TextKern kern: -1)].
 		char == $+ ifTrue: [attrList add: (TextKern kern: 1)].
-		char == $c ifTrue: [attrList add: (TextColor scanFrom: strm)]. "color"
-		char == $L ifTrue: [attrList add: (TextLink scanFrom: strm)]. "L not look like 1"
-		char == $R ifTrue: [attrList add: (TextURL scanFrom: strm)].
-				"R capitalized so it can follow a number"
-		char == $P ifTrue: [attrList add: (TextPrintIt scanFrom: strm)].
-		char == $d ifTrue: [attrList add: (TextDoIt scanFrom: strm)].
 		"space, cr do nothing"
 		].
 	values add: attrList asArray.
