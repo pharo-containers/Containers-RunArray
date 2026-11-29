@@ -12,7 +12,7 @@ The following script installs Containers-RunArray in Pharo.
 ```smalltalk
 Metacello new
   baseline: 'ContainersRunArray';
-  repository: 'github://pharo-containers/Containers-RunArray:v1.0.0/';
+  repository: 'github://pharo-containers/Containers-RunArray:v1.0.1/';
   load.
 ```
 
@@ -23,5 +23,5 @@ Add the following code to your Metacello baseline or configuration
 ```smalltalk
 spec 
    baseline: 'ContainersRunArray' 
-   with: [ spec repository: 'github://pharo-containers/Containers-RunArray:v1.0.0/' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-RunArray:v1.0.1/' ].
 ```
